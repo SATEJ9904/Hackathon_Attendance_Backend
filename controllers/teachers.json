@@ -1,0 +1,26 @@
+[
+  {
+    "fullName": "Dr. Anjali Kulkarni",
+    "email": "anjali.kulkarni@college.edu",
+    "password": "$2b$10$yXGQF5lZC6jQ9Xy9wO2dXuZz6F6mP6KqZQ1jJx9yYcQ2f2y9k5X9e",
+    "courses": ["BCA", "MCA"],
+    "role": "teacher",
+    "createdAt": "2025-01-10T09:30:00.000Z"
+  },
+  {
+    "fullName": "Prof. Rohit Deshmukh",
+    "email": "rohit.deshmukh@college.edu",
+    "password": "$2b$10$Kp9fQzWmKkZxR0z8X0KxG.7m5HqCkQy6pY8MZyZ9E8R1ZxFq2YqQy",
+    "courses": ["BBA", "MBA"],
+    "role": "teacher",
+    "createdAt": "2025-01-10T09:35:00.000Z"
+  },
+  {
+    "fullName": "Ms. Pooja Patil",
+    "email": "pooja.patil@college.edu",
+    "password": "$2b$10$R9YxK1QqMZyP6Q2HfZ0y1C6M8RZ8pKxFZ2y9YF5Q1Xq6mYzYx9X2e",
+    "courses": ["BCA"],
+    "role": "teacher",
+    "createdAt": "2025-01-10T09:40:00.000Z"
+  }
+]
